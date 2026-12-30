@@ -14,3 +14,11 @@ class Calculator:
         if b == 0:
             raise ZeroDivisionError("Cannot divide by zero")
         return a / b
+
+    def power(self, a, b):
+        return a ** b
+
+    def mod(self, a, b):
+        if b == 0:
+            raise ZeroDivisionError("Cannot calculate modulo by zero")
+        return a % b
