@@ -6,3 +6,11 @@ class Calculator:
 
     def sub(self, a, b):
         return a - b
+
+    def mul(self, a, b):
+        return a * b
+
+    def div(self, a, b):
+        if b == 0:
+            raise ZeroDivisionError("Cannot divide by zero")
+        return a / b
